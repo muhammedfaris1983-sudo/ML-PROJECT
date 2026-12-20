@@ -94,16 +94,13 @@ Open the local URL printed by Streamlit. Keep the three PKL files in the project
 
 ## 8. Limitations and Future Improvements
 
-- Evaluate precision, recall, F1 and a confusion matrix alongside accuracy.
-- Use a consistent fitted categorical encoder for training and inference. The notebook currently applies dummy encoding separately to training and test data.
 - Review SMOTE for categorical features and use cross-validation on training folds.
 - Verify label definitions and dataset provenance, and test on newer independent product data.
 - Add more relevant information such as price, sales history and inventory if available.
-- Add explainability tools to inspect feature contributions and validate their interpretation.
 
 ## 9. Tech Stack and Contact
 
 - Python, pandas, NumPy
 - scikit-learn, imbalanced-learn, XGBoost
 - Jupyter Notebook, Streamlit, Joblib, matplotlib
-- muhammed-faris-m-s-b8518b451, muhammedfaris1983@gmail.com, 7306830585
+- www.linkedin.com/in/muhammed-faris-m-s-b8518b451, muhammedfaris1983@gmail.com, 7306830585
